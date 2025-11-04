@@ -1,0 +1,24 @@
+# OS / editors
+.DS_Store
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+env/
+venv/
+
+# Models / data / logs (adjust as needed)
+models/*.bin
+models/*.pt
+models/*.pth
+checkpoints/
+outputs/
+logs/
+data/raw/
